@@ -2,7 +2,7 @@
 
 ## `getPosition()`
 
-### purpose
+**Description**
 
 Calculates steps using angular position. Inverse of `getRotation()` in `osc_rotation` Header.
 
